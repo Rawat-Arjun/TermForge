@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TermForge | Generate Professional Terms & Conditions in Minutes</title>
+    <meta name="description"
+        content="Generate legally structured Terms & Conditions for your apps and websites. Professional, fast, and easy to use.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Term<span>Forge</span></a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#faq">FAQ</a>
+                <a href="#generator" class="btn btn-primary btn-sm">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="badge">Trusted by Developers & Startups</div>
+                <h1>Generate Professional <span>Terms & Conditions</span> in Minutes</h1>
+                <p>Protect your business with legally structured documents tailored to your specific needs. Fast,
+                    reliable, and developer-friendly.</p>
+                <div class="hero-btns">
+                    <a href="#generator" class="btn btn-primary btn-rounded btn-lg">Generate Terms Now</a>
+                    <a href="#sample" class="btn btn-secondary btn-rounded btn-lg">View Sample</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Image placeholder, will be updated -->
+                <div class="hero-mockup">
+                    <div class="mockup-header">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="line"></div>
+                        <div class="line"></div>
+                        <div class="line short"></div>
+                        <div class="rect"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="generator" class="generator-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Generate Your Document</h2>
+                <p>Complete the steps below to create your custom Terms & Conditions.</p>
+            </div>
+
+            <div class="generator-card">
+                <div class="toggle-container">
+                    <button class="toggle-btn active" data-type="app">Generate for App</button>
+                    <button class="toggle-btn" data-type="website">Generate for Website</button>
+                </div>
+
+                <div class="form-steps">
+                    <div class="step-indicator">
+                        <div class="step active" data-step="1">1</div>
+                        <div class="step" data-step="2">2</div>
+                        <div class="step" data-step="3">3</div>
+                    </div>
+
+                    <form id="termsForm">
+                        <!-- Step 1 -->
+                        <div class="form-step active" id="step1">
+                            <h3>General Information</h3>
+                            <div class="form-group">
+                                <label for="appName">Company / App Name</label>
+                                <input type="text" id="appName" placeholder="e.g. TermForge Inc." required>
+                            </div>
+                            <div class="form-group" id="urlGroup">
+                                <label for="websiteUrl">Website URL (optional)</label>
+                                <input type="url" id="websiteUrl" placeholder="https://example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Contact Email</label>
+                                <input type="email" id="email" placeholder="contact@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="jurisdiction">Country / Jurisdiction</label>
+                                <input type="text" id="jurisdiction" placeholder="e.g. United States, Delaware"
+                                    required>
+                            </div>
+                            <div class="form-nav">
+                                <span></span>
+                                <button type="button" class="btn btn-primary next-step">Next Step</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="form-step" id="step2">
+                            <h3>Service Details</h3>
+                            <div class="form-group">
+                                <label for="serviceType">Type of service</label>
+                                <select id="serviceType">
+                                    <option value="SaaS">SaaS</option>
+                                    <option value="eCommerce">eCommerce</option>
+                                    <option value="Blog">Blog</option>
+                                    <option value="Marketplace">Marketplace</option>
+                                    <option value="Mobile App">Mobile App</option>
+                                </select>
+                            </div>
+                            <div class="form-grid">
+                                <div class="check-group">
+                                    <label>User accounts required?</label>
+                                    <div class="radio-group">
+                                        <input type="radio" name="accounts" id="accYes" value="yes" checked> <label
+                                            for="accYes">Yes</label>
+                                        <input type="radio" name="accounts" id="accNo" value="no"> <label
+                                            for="accNo">No</label>
+                                    </div>
+                                </div>
+                                <div class="check-group">
+                                    <label>Payment processing?</label>
+                                    <div class="radio-group">
+                                        <input type="radio" name="payments" id="payYes" value="yes" checked> <label
+                                            for="payYes">Yes</label>
+                                        <input type="radio" name="payments" id="payNo" value="no"> <label
+                                            for="payNo">No</label>
+                                    </div>
+                                </div>
+                                <div class="check-group">
+                                    <label>Subscription model?</label>
+                                    <div class="radio-group">
+                                        <input type="radio" name="sub" id="subYes" value="yes"> <label
+                                            for="subYes">Yes</label>
+                                        <input type="radio" name="sub" id="subNo" value="no" checked> <label
+                                            for="subNo">No</label>
+                                    </div>
+                                </div>
+                                <div class="check-group">
+                                    <label>Refund policy required?</label>
+                                    <div class="radio-group">
+                                        <input type="radio" name="refund" id="refYes" value="yes"> <label
+                                            for="refYes">Yes</label>
+                                        <input type="radio" name="refund" id="refNo" value="no" checked> <label
+                                            for="refNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-nav">
+                                <button type="button" class="btn btn-secondary prev-step">Previous</button>
+                                <button type="button" class="btn btn-primary next-step">Next Step</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="form-step" id="step3">
+                            <h3>Legal Clauses</h3>
+                            <div class="form-grid">
+                                <div class="check-group">
+                                    <label>IP Protection clause?</label>
+                                    <div class="radio-group">
+                                        <input type="radio" name="ip" id="ipYes" value="yes" checked> <label
+                                            for="ipYes">Yes</label>
+                                        <input type="radio" name="ip" id="ipNo" value="no"> <label for="ipNo">No</label>
+                                    </div>
+                                </div>
+                                <div class="check-group">
+                                    <label>Limitation of liability?</label>
+                                    <div class="radio-group">
+                                        <input type="radio" name="liability" id="liabYes" value="yes" checked> <label
+                                            for="liabYes">Yes</label>
+                                        <input type="radio" name="liability" id="liabNo" value="no"> <label
+                                            for="liabNo">No</label>
+                                    </div>
+                                </div>
+                                <div class="check-group">
+                                    <label>Termination rights?</label>
+                                    <div class="radio-group">
+                                        <input type="radio" name="termination" id="termYes" value="yes" checked> <label
+                                            for="termYes">Yes</label>
+                                        <input type="radio" name="termination" id="termNo" value="no"> <label
+                                            for="termNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-nav">
+                                <button type="button" class="btn btn-secondary prev-step">Previous</button>
+                                <button type="submit" class="btn btn-primary">Generate Document</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section (Initially Hidden) -->
+    <section id="results" class="results-section hidden">
+        <div class="container">
+            <div class="results-card">
+                <div class="results-header">
+                    <h3>Your Generated Terms & Conditions</h3>
+                    <div class="results-actions">
+                        <button class="btn btn-secondary btn-sm" id="copyBtn">Copy Text</button>
+                        <button class="btn btn-secondary btn-sm" id="downloadTxt">Download TXT</button>
+                        <button class="btn btn-primary btn-sm" id="downloadDoc">Download DOC</button>
+                    </div>
+                </div>
+                <div class="document-viewer" id="docContent">
+                    <!-- Generated content goes here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose TermForge?</h2>
+                <p>Everything you need to stay compliant and protect your digital assets.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Generation</h3>
+                    <p>Get your legal documents in under 2 minutes with our intuitive wizard.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚖️</div>
+                    <h3>Legally Structured</h3>
+                    <p>Built using industry-standard legal frameworks for maximum protection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Easy to Use</h3>
+                    <p>No legal jargon. Just simple questions and professional results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Three simple steps to legal compliance.</p>
+            </div>
+            <div class="how-grid">
+                <div class="how-step">
+                    <div class="step-num">01</div>
+                    <h3>Fill Details</h3>
+                    <p>Enter your basic app or company information.</p>
+                </div>
+                <div class="how-step">
+                    <div class="step-num">02</div>
+                    <h3>Select Clauses</h3>
+                    <p>Choose the specific legal protections you need.</p>
+                </div>
+                <div class="how-step">
+                    <div class="step-num">03</div>
+                    <h3>Download</h3>
+                    <p>Get your Terms & Conditions in multiple formats.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted by Thousands</h2>
+                <p>See what other developers and founders are saying.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"TermForge saved us thousands in legal fees. The document was comprehensive and easy to
+                        generate."</p>
+                    <div class="user">
+                        <strong>Alex Johnson</strong>
+                        <span>Founder, TechScale</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The best tool for quick T&C generation. Highly recommended for startups."</p>
+                    <div class="user">
+                        <strong>Sarah Chen</strong>
+                        <span>CTO, InnovateLabs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>Is it really free?</h3>
+                    <p>Yes, our basic generator is completely free for individual developers and small startups.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Are these documents legally binding?</h3>
+                    <p>While we provide industry-standard templates, we always recommend a final review by a legal
+                        professional for specific complex cases.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What formats do you provide?</h3>
+                    <p>Currently, we support TXT, DOC, and Copy-to-clipboard options.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Term<span>Forge</span></a>
+                    <p>Empowering businesses with fast, reliable legal document generation.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#generator">Generator</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TermForge Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
